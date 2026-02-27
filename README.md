@@ -9,6 +9,10 @@ The dataset is prepared for further visualization and insights generation.
 - Format: Microsoft Excel
 - Type: Structured tabular data
 
+## 📂 Dataset
+
+[Click here to open the dataset](equality-score-data.xlsx.xlsx)
+
 ## 📊 Columns Included
 - Equality Class
 - Equality Score
